@@ -1,0 +1,1 @@
+import{_ as e,o as d,c as a,a3 as r}from"./chunks/framework.Bz59B7-q.js";const p=JSON.parse('{"title":"Costs","description":"","frontmatter":{},"headers":[],"relativePath":"costs.md","filePath":"costs.md"}'),o={name:"costs.md"};function n(s,t,i,h,c,l){return d(),a("div",null,[...t[0]||(t[0]=[r("",13)])])}const m=e(o,[["render",n]]);export{p as __pageData,m as default};

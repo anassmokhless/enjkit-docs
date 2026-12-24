@@ -1,0 +1,1 @@
+import{_ as t,o as a,c as n,a3 as d}from"./chunks/framework.Bz59B7-q.js";const p=JSON.parse('{"title":"enjkit","description":"","frontmatter":{},"headers":[],"relativePath":"index.md","filePath":"index.md"}'),o={name:"index.md"};function i(r,e,s,c,l,h){return a(),n("div",null,[...e[0]||(e[0]=[d("",15)])])}const m=t(o,[["render",i]]);export{p as __pageData,m as default};
